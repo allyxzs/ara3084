@@ -1,0 +1,11 @@
+# ARA 3084 · Fantasy Guide · Floating Castles
+node_modules/
+*.log
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.swp
+dist/
+coverage/
